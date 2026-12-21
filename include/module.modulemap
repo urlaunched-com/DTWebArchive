@@ -1,0 +1,14 @@
+//
+//  module.modulemap
+//  DTWebArchive
+//
+//  Created by Maksym Horobets on 21.12.2026.
+//  © 2026 You are launched
+//
+
+module DTWebArchive {
+    umbrella "DTWebArchive"
+
+    export *
+    module * { export * }
+}
